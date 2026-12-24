@@ -13,9 +13,9 @@ html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C2
 #allrecords .pills a:hover,#allrecords .rv-more a:hover,#allrecords .dmc .add:hover,#allrecords .dmc .btn2:hover{background:#4A130D;color:#FBE7B8}
 /* шапка и меню */
 #allrecords .dmt-h{background:#3E0F0A;color:#FDF4E4;box-shadow:0 1px 0 #EBCB8E66}
-#allrecords .dmt-h.sc{box-shadow:0 1px 0 #EBCB8E66,0 12px 30px #2a090680}
-#allrecords .dmt-h .du,#allrecords .dmt-mm .du{content:url(https://static.tildacdn.com/tila6361-6337-4633-b937-326438663163/dul.png)}
-#allrecords .dmt-h .wm,#allrecords .dmt-mm .wm{filter:brightness(0) invert(86%) sepia(32%) saturate(560%) hue-rotate(342deg) brightness(98%)}
+#allrecords .dmt-h.sc{box-shadow:0 1px 0 #EBCB8E66,0 10px 22px -8px #2a090666}
+#allrecords .dmt-h .du,#allrecords .dmt-mm .du,#allrecords .dmt-f .du{content:url(https://static.tildacdn.com/tila6361-6337-4633-b937-326438663163/dul.png)}
+#allrecords .dmt-h .wm,#allrecords .dmt-mm .wm,#allrecords .dmt-f .wm{opacity:1;filter:brightness(0) invert(86%) sepia(32%) saturate(560%) hue-rotate(342deg) brightness(98%)}
 #allrecords .dmt-h nav a.on,#allrecords .dmt-h nav a:hover,#allrecords .dmt-h .tel:hover{color:#EBCB8E;border-color:#EBCB8E}
 #allrecords .dmt-h .tel{border-color:#EBCB8E66}
 #allrecords .dmt-h .dmt-rb,#allrecords .dmt-mm .dmt-rb{border-color:#EBCB8E;color:#FBE7B8}
@@ -72,13 +72,13 @@ html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C2
 #allrecords .dmc .fl span,#allrecords .dmc .sub,#allrecords .dmc .u,#allrecords .dmc .hint,#allrecords .dmc .ep p{color:#65493D}
 #allrecords .dz-g{border-color:#D9AE62;border-radius:4px}#allrecords .dz button{color:#38150D!important}
 /* связь и подвал с золотым предметом страницы */
-#allrecords section:has(.ct){background:linear-gradient(90deg,#3e0f0af5 0,#3e0f0ae0 44%,#3e0f0a73 72%,#3e0f0a26),var(--obj,none) 78% 50%/cover #3E0F0A;color:#FDF4E4}
+#allrecords section:has(.ct){background:linear-gradient(90deg,#3E0F0A 0,#3E0F0A 34%,#3e0f0ad9 52%,#3e0f0a8c 76%,#3e0f0a33),var(--obj,none) 100% 55%/auto 165% no-repeat #3E0F0A;color:#FDF4E4}
 #allrecords section:has(.ct) h2,#allrecords section:has(.ct) .big,#allrecords section:has(.ct) h3{color:#FDF4E4!important}
-#allrecords section:has(.ct) .lead,#allrecords section:has(.ct) p{color:#F6E6D2}
+#allrecords section:has(.ct) .ct :not(.btn):not(.pills *):not(.cap):not(h2){color:#F9EBD8!important;text-shadow:0 1px 10px #3e0f0a}#allrecords section:has(.ct) .btn{text-shadow:none}
 #allrecords section:has(.ct) .pills a{color:#FBE7B8;border-color:#EBCB8E;background:#3e0f0a80}
 #allrecords section:has(.ct) .pills a:hover{background:#EBCB8E;color:#38150D}
 #allrecords .dmt-f{background:#3E0F0A;color:#F3DFC8}
-#allrecords .dmt-f h4{color:#EBCB8E}#allrecords .dmt-f a,#allrecords .dmt-f p,#allrecords .dmt-f span,#allrecords .dmt-f .cols a{color:#F3DFC8}#allrecords .dmt-f a:hover{color:#EBCB8E}
+#allrecords .dmt-f h4{color:#EBCB8E}#allrecords .dmt-f :not(h4){color:#F3DFC8!important;opacity:1}#allrecords .dmt-f a:hover{color:#EBCB8E}
 /* окно заявки */
 #allrecords [data-record-type="702"] .t-popup__container{border-color:#D9AE62!important;background:#FAF3E7!important}
 #allrecords [data-record-type="702"] .t702__title{color:#4A130D!important}
