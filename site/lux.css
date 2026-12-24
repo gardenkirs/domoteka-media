@@ -96,4 +96,4 @@ html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C2
 #allrecords .dz a.dz-b{background:none;border:1px solid #EBCB8E;color:#FBE7B8}#allrecords .dz a.dz-b:hover{background:#EBCB8E;color:#38150D}
 #allrecords .dz-c input{accent-color:#B8863B}
 #dmtBar{background:#3E0F0A!important;border-top-color:#EBCB8E!important}#dmtBar a.call{background:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C28C3B)!important;color:#38150D!important;font-weight:600}
-@media(min-width:960px){#allrecords section:has(.ct) .ct{grid-template-columns:minmax(0,1fr);gap:26px;max-width:560px;margin-left:0}#allrecords section:has(.ct):before{width:54vw}}
+@media(min-width:960px){#allrecords section:has(.ct) .ct{grid-template-columns:minmax(0,min(560px,46vw));gap:26px}#allrecords section:has(.ct):before{width:54vw}}
