@@ -98,3 +98,4 @@ html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C2
 #dmtBar{background:#3E0F0A!important;border-top-color:#EBCB8E!important}#dmtBar a.call{background:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C28C3B)!important;color:#38150D!important;font-weight:600}
 @media(min-width:960px){#allrecords section:has(.ct) .ct{grid-template-columns:minmax(0,min(560px,46vw));gap:26px}#allrecords section:has(.ct):before{width:54vw}}
 #allrecords a[data-dt="t"]:empty{display:inline-block;min-width:9.4em}
+#allrecords .dmt-h .wm,#allrecords .dmt-h .du{transition:width .25s,height .25s}
