@@ -99,3 +99,4 @@ html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C2
 @media(min-width:960px){#allrecords section:has(.ct) .ct{grid-template-columns:minmax(0,min(560px,46vw));gap:26px}#allrecords section:has(.ct):before{width:54vw}}
 #allrecords a[data-dt="t"]:empty{display:inline-block;min-width:9.4em}
 #allrecords .dmt-h .wm,#allrecords .dmt-h .du{transition:width .25s,height .25s}
+#allrecords .dmt-mm .top a img,#allrecords .dmt-mm .top>img,#allrecords .dmt-mm .top .logo img{opacity:1;filter:brightness(0) invert(86%) sepia(32%) saturate(560%) hue-rotate(342deg) brightness(98%)}#allrecords .dmt-mm .bot p,#allrecords .dmt-mm .bot span{color:#F6E6D2!important}

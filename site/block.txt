@@ -102,6 +102,7 @@ html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C2
 @media(min-width:960px){#allrecords section:has(.ct) .ct{grid-template-columns:minmax(0,min(560px,46vw));gap:26px}#allrecords section:has(.ct):before{width:54vw}}
 #allrecords a[data-dt="t"]:empty{display:inline-block;min-width:9.4em}
 #allrecords .dmt-h .wm,#allrecords .dmt-h .du{transition:width .25s,height .25s}
+#allrecords .dmt-mm .top a img,#allrecords .dmt-mm .top>img,#allrecords .dmt-mm .top .logo img{opacity:1;filter:brightness(0) invert(86%) sepia(32%) saturate(560%) hue-rotate(342deg) brightness(98%)}#allrecords .dmt-mm .bot p,#allrecords .dmt-mm .bot span{color:#F6E6D2!important}
 </style>
 <script>
 (()=>{const C='https://static.tildacdn.com/tila',O={mortgage:'6565-6335-4237-a239-393761353434/coins',ipoteka:'6565-6335-4237-a239-393761353434/coins',semejnaya:'6565-6335-4237-a239-393761353434/coins',prodazha:'3565-6363-4037-b566-383233383833/house',pokupka:'3637-6666-4035-b434-396361613038/key',novostrojki:'3430-3864-4139-a666-636531653065/tower',poleznoe:'3330-6633-4562-b664-326438663730/book',strahovanie:'6435-6536-4833-a163-336165633663/lupa'},k=Object.keys(O).find(k=>location.pathname.slice(1).startsWith(k));document.documentElement.style.setProperty('--obj','url('+C+(k?O[k]:'3430-6362-4766-b561-343161313661/dark')+'.webp)')})();
