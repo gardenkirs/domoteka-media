@@ -1,0 +1,6 @@
+<!-- ДОМОТЕКА: номер телефона собирается на странице, в коде его нет -->
+<script>
+(function(){var T={"t": "MjAyMDcyMjM0MzcrOmxldA==", "g": "MTExNTU1ODc2OTcrL2VtLnQvLzpzcHR0aA==", "w": "MTExNTU1ODc2OTcvZW0uYXcvLzpzcHR0aA=="},N='MjAtMjAtNzIyICkzNDMoIDcr';function d(s){return atob(s).split('').reverse().join('')}
+function f(){document.querySelectorAll('[data-dt]').forEach(function(a){if(a.getAttribute('data-ok'))return;var k=a.getAttribute('data-dt');if(!T[k])return;a.setAttribute('data-ok','1');a.href=d(T[k]);if(k=='t'&&!a.textContent.trim()&&!a.querySelector('svg'))a.textContent=d(N)})}
+if(document.readyState!='loading')f();document.addEventListener('DOMContentLoaded',f);window.addEventListener('load',f)})();
+</script>

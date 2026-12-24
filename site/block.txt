@@ -1,0 +1,107 @@
+
+<!-- ДОМОТЕКА: золотое оформление -->
+<style id="dmt-lux">
+/* ДОМОТЕКА, золотой слой для внутренних страниц: краски и кнопки главной */
+html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C28C3B);--gt:linear-gradient(100deg,#DDB264,#FBE7B8 48%,#E0B768 78%,#F4DBA2);--rd:radial-gradient(110% 130% at 82% 8%,#8A2C1E 0%,#5A1912 42%,#3E0F0A 100%)}
+#allrecords .dmt,#allrecords .dmc,#allrecords .dmo,#allrecords .dmp,#allrecords .dmv .cmp{--bg:#FAF3E7;--bg2:#F1E5D3;--ink:#2B1611;--terra:#8A5A1C;--gold:#B8863B;--goldS:rgba(184,134,59,.55);--mut:#65493D}
+#allrecords .dmt,#allrecords .dmc,#allrecords .dmo,#allrecords .dmv .cmp{background:var(--bg);color:var(--ink)}
+#allrecords .dmt h2,#allrecords .dmc h2,#allrecords .dmc h3,#allrecords .dmo h2,#allrecords .dmv .cmp h2{color:#4A130D!important;text-wrap:balance}
+#allrecords .cap,#allrecords .eb{color:#8A5A1C;font-weight:600}
+#allrecords .cap:after,#allrecords .eb:after{content:'';display:block;width:64px;height:2px;margin-top:14px;background:var(--gg);border-radius:2px}
+#allrecords .dline i{background:linear-gradient(90deg,#B8863B00,#B8863B 18%,#F3D798 50%,#B8863B 82%,#B8863B00)}
+/* кнопки */
+#allrecords .btn,#allrecords .dmc .btn,#allrecords .dmv .btn,#allrecords .dmo .btn,#allrecords .dz button,#allrecords .t-submit,#allrecords .ar-cta .btn,#allrecords .pg .btn,#allrecords .pg.light .btn,#allrecords .hard .btn{background:var(--gg)!important;background-size:220% 100%!important;background-position:30% 0!important;color:#38150D!important;font-weight:600;box-shadow:inset 0 1px 0 #FFF6DC,inset 0 0 0 1px #A87428,0 10px 26px -12px #3e0f0a99;transition:background-position .7s,box-shadow .3s}
+#allrecords .btn:hover,#allrecords .dz button:hover,#allrecords .t-submit:hover{background-position:85% 0!important;box-shadow:inset 0 1px 0 #FFF6DC,inset 0 0 0 1px #A87428,0 14px 30px -10px #3e0f0ab3}
+#allrecords .pills a,#allrecords .rv-more a,#allrecords .dmc .add,#allrecords .dmc .btn2,#allrecords .dmt-mm .row a{border:1px solid #B8863B;color:#4A130D;background:none}
+#allrecords .pills a:hover,#allrecords .rv-more a:hover,#allrecords .dmc .add:hover,#allrecords .dmc .btn2:hover{background:#4A130D;color:#FBE7B8}
+/* шапка и меню */
+#allrecords .dmt-h{background:#3E0F0A;color:#FDF4E4;box-shadow:0 1px 0 #EBCB8E66}
+#allrecords .dmt-h.sc{box-shadow:0 1px 0 #EBCB8E66,0 10px 22px -8px #2a090666}
+#allrecords .dmt-h .du,#allrecords .dmt-mm .du,#allrecords .dmt-f .du{content:url(https://static.tildacdn.com/tila6361-6337-4633-b937-326438663163/dul.png)}
+#allrecords .dmt-h .wm,#allrecords .dmt-mm .wm,#allrecords .dmt-f .wm{opacity:1;filter:brightness(0) invert(86%) sepia(32%) saturate(560%) hue-rotate(342deg) brightness(98%)}
+#allrecords .dmt-h nav a.on,#allrecords .dmt-h nav a:hover,#allrecords .dmt-h .tel:hover{color:#EBCB8E;border-color:#EBCB8E}
+#allrecords .dmt-h .tel{border-color:#EBCB8E66}
+#allrecords .dmt-h .dmt-rb,#allrecords .dmt-mm .dmt-rb{border-color:#EBCB8E;color:#FBE7B8}
+#allrecords .dmt-h .dline{opacity:.8}
+#allrecords .dmt-mm{background:var(--rd);color:#FDF4E4}
+#allrecords .dmt-mm .top{border-color:#EBCB8E66}#allrecords .dmt-mm .row a{color:#FBE7B8;border-color:#EBCB8E}
+/* первый экран */
+#allrecords .dmt-hero.yk,#allrecords .pg,#allrecords .pg.light,#allrecords .dms .hd,#allrecords .dmp,#allrecords section.ar-top{background:var(--rd)!important;color:#FDF4E4}
+#allrecords .dmt-hero .t,#allrecords .pg .t,#allrecords .pg.light .t,#allrecords .dms .tt1,#allrecords .dmp h1,#allrecords .ar-h1{color:#FDF4E4}
+#allrecords .dmt-hero h1,#allrecords .pg h1,#allrecords .pg.light h1,#allrecords .dms h1,#allrecords .ar-top .ar-crumb,#allrecords .ar-top .ar-crumb a,#allrecords .dmp .eb,#allrecords .dmt-hero .role{color:#EBCB8E}
+#allrecords .dms h1:after{display:none}
+#allrecords .dmt-hero .d,#allrecords .pg .d,#allrecords .pg .d *,#allrecords .dms .hd .lead,#allrecords .dmp p,#allrecords .ar-top .ar-lead,#allrecords .ar-top .ar-meta,#allrecords .ar-top .ar-meta b{color:#F6E6D2}
+#allrecords .dmt-hero .bar,#allrecords .pg .bar,#allrecords .dmp .gl,#allrecords .dmv .gl{width:96px;height:2px;background:var(--gg)}
+#allrecords .dmt-hero .st b,#allrecords .pg .st b,#allrecords .pg.light .st b,#allrecords .dmv .st b,#allrecords .dmv .two .n,#allrecords .dmv .val h2 i{background:var(--gt);-webkit-background-clip:text;background-clip:text;color:transparent}
+#allrecords .dmt-hero .st span,#allrecords .pg .st span{color:#F3DFC8;opacity:1}
+#allrecords .dmt-hero .st>div,#allrecords .pg .st>div,#allrecords .pg.light .st>div{border-color:#EBCB8E80}
+#allrecords .dmt-hero .msg a,#allrecords .pg .msg a,#allrecords .pg.light .msg a{border-color:#EBCB8E99;color:#FDF4E4}
+#allrecords .dmt-hero .msg a:hover,#allrecords .pg .msg a:hover{background:#EBCB8E;color:#38150D}
+#allrecords .dmt-hero .pr-l,#allrecords .pg .pr-l,#allrecords .pg.light .pr-l{color:#FBE7B8;border-color:#EBCB8E}
+/* портрет в золотой раме */
+#allrecords .dmt-hero .ph:before,#allrecords .ph-img:before{inset:-13px!important;left:-13px!important;top:-13px!important;border:1px solid #EBCB8E!important;border-radius:3px;box-shadow:inset 0 0 0 5px #5A1912,inset 0 0 0 6px #B8863B}
+#allrecords .dmt-hero .ph img,#allrecords .ph-img img{border-radius:0;box-shadow:0 0 0 2px #D9AE62,0 34px 60px -26px #1b0402}
+/* цены */
+#allrecords .acc .pr,#allrecords .dmo .c .pr,#allrecords .nums b,#allrecords .yk-case b,#allrecords .yk-p i,#allrecords .ar-tbl td.n{color:#8A5A1C}
+#allrecords .acc summary:hover .tt{color:#8A5A1C}
+#allrecords .acc[open]{background:linear-gradient(90deg,#fff0,#fffaf0 12%,#fffaf0 88%,#fff0)}
+/* карточки */
+#allrecords .rv-c,#allrecords .yk-case,#allrecords .art-c,#allrecords .ar-sum,#allrecords .dmo .c{background:#FFFBF3;border:1px solid #D9AE62;border-radius:3px;outline:1px solid #D9AE6266;outline-offset:5px;box-shadow:0 22px 44px -34px #3e0f0a99}
+#allrecords .rv-cs{gap:36px}#allrecords .dmo .g4{gap:32px}
+#allrecords .rv-q{color:#C79A4C}#allrecords .rv-s .st{color:#B8863B}
+#allrecords .circ{background:var(--gg);border:0;color:#38150D;box-shadow:inset 0 1px 0 #FFF6DC,0 0 0 5px var(--bg),0 0 0 6px #D9AE62}
+#allrecords .alt .circ{box-shadow:inset 0 1px 0 #FFF6DC,0 0 0 5px var(--bg2),0 0 0 6px #D9AE62}
+#allrecords .steps:before{background:#D9AE62}
+/* тёмные полосы */
+#allrecords .hard,#allrecords .dmv .val,#allrecords .dmo .strip,#allrecords .ar-cta,#allrecords .dz-r,#allrecords .dmc .res{background:var(--rd)!important;color:#FDF4E4}
+#allrecords .hard{border-radius:4px;box-shadow:0 0 0 1px #D9AE62}
+#allrecords .hard:before{border-color:#EBCB8E80;inset:10px}
+#allrecords .hard .cap,#allrecords .dmv .val .eb,#allrecords section:has(.ct) .cap{color:#EBCB8E}
+#allrecords .hard h2,#allrecords .dmv .val h2,#allrecords .ar-cta h3{color:#FDF4E4!important}
+#allrecords .hard .lead,#allrecords .hard li,#allrecords .dmv .val p,#allrecords .ar-cta p{color:#F6E6D2}
+#allrecords .hard li{border-color:#EBCB8E59}#allrecords .hard li:before{height:2px;background:var(--gg)}
+#allrecords .dmv .card,#allrecords .dmv .two .c{border-color:#D9AE62;outline-color:#D9AE62}
+#allrecords .dmv .two .c{outline:1px solid #D9AE6266;outline-offset:5px}
+#allrecords .dmo .strip p i{color:#EBCB8E}
+/* калькулятор */
+#allrecords .dmc .res{border-color:#EBCB8E;outline-color:#D9AE62}
+#allrecords .dmc .res .k,#allrecords .dmc .res .big2,#allrecords .dmc .res .row span,#allrecords .dmc .res .note{color:#F0DAC1}
+#allrecords .dmc .res .row{border-color:#EBCB8E4d}#allrecords .dmc .res .row b{color:#FDF4E4}#allrecords .dmc .res .row.save b{color:#F4DBA2}
+#allrecords .dmc .res .big,#allrecords .dz-sum{background:var(--gt);-webkit-background-clip:text;background-clip:text;color:transparent}
+#allrecords .dmc .res .btn2{color:#FBE7B8;border-color:#EBCB8E}
+#allrecords .dmc input[type=range]{height:3px;background:linear-gradient(90deg,#C28C3B,#E8C171 var(--p,50%),#DCCDB6 var(--p,50%))}
+#allrecords .dmc input[type=range]::-webkit-slider-thumb{width:28px;height:28px;border:1px solid #A87428;background:radial-gradient(circle at 35% 28%,#FFF3D0,#E8C171 45%,#B07A2C);box-shadow:0 3px 8px #3e0f0a59}
+#allrecords .dmc input[type=range]::-moz-range-thumb{width:28px;height:28px;border:1px solid #A87428;background:radial-gradient(circle at 35% 28%,#FFF3D0,#E8C171 45%,#B07A2C)}
+#allrecords .dmc .fl span,#allrecords .dmc .sub,#allrecords .dmc .u,#allrecords .dmc .hint,#allrecords .dmc .ep p{color:#65493D}
+#allrecords .dz-g{border-color:#D9AE62;border-radius:4px}#allrecords .dz button{color:#38150D!important}
+/* связь и подвал с золотым предметом страницы */
+#allrecords section:has(.ct){background:#3E0F0A;color:#FDF4E4;position:relative;overflow:hidden}#allrecords section:has(.ct)>*{position:relative;z-index:1}#allrecords section:has(.ct):before{content:'';position:absolute;z-index:0;right:0;top:0;bottom:0;width:min(56vw,1000px);background:var(--obj,none) 50% 55%/cover;-webkit-mask-image:linear-gradient(90deg,#0000 4%,#0006 34%,#000 74%);mask-image:linear-gradient(90deg,#0000 4%,#0006 34%,#000 74%)}
+#allrecords section:has(.ct) h2,#allrecords section:has(.ct) .big,#allrecords section:has(.ct) h3{color:#FDF4E4!important}
+#allrecords section:has(.ct) .ct :not(.btn):not(.pills *):not(.cap):not(h2){color:#F9EBD8!important;text-shadow:0 1px 10px #3e0f0a}#allrecords section:has(.ct) .btn{text-shadow:none}
+#allrecords section:has(.ct) .pills a{color:#FBE7B8;border-color:#EBCB8E;background:#3e0f0a80}
+#allrecords section:has(.ct) .pills a:hover{background:#EBCB8E;color:#38150D}
+#allrecords .dmt-f{background:#3E0F0A;color:#F3DFC8}
+#allrecords .dmt-f h4{color:#EBCB8E}#allrecords .dmt-f :not(h4){color:#F3DFC8!important;opacity:1}#allrecords .dmt-f a:hover{color:#EBCB8E}
+/* окно заявки */
+#allrecords [data-record-type="702"] .t-popup__container{border-color:#D9AE62!important;background:#FAF3E7!important}
+#allrecords [data-record-type="702"] .t702__title{color:#4A130D!important}
+#allrecords [data-record-type="702"] .t702__title:after{height:2px;width:96px;background:var(--gg)}
+#allrecords [data-record-type="702"] .t-popup__container a{color:#7A4B12!important}
+#allrecords [data-record-type="702"] .t-submit{border:0!important}
+@media(max-width:959px){#allrecords section:has(.ct){padding-bottom:70vw!important}#allrecords section:has(.ct):before{top:auto;width:100%;height:78vw;-webkit-mask-image:linear-gradient(#0000,#000 34%);mask-image:linear-gradient(#0000,#000 34%)}#allrecords .dmt-hero .ph,#allrecords .pg .ph-img{margin:13px!important}}
+@media(prefers-reduced-motion:reduce){#allrecords .btn{transition:none}}
+#allrecords .ph-in.has img,#allrecords .lead-a img{border-radius:0!important;box-shadow:0 0 0 2px #D9AE62,0 0 0 8px #FAF3E7,0 0 0 9px #D9AE62,0 30px 50px -28px #3e0f0a99}
+#allrecords .ph-in.has{margin:9px}
+#allrecords .ar-cover{border-radius:0;box-shadow:0 0 0 2px #D9AE62,0 34px 60px -30px #1b0402}
+#allrecords .ar-top{padding-bottom:64px!important}#allrecords .ar-body h2{color:#4A130D!important}#allrecords .ar-q{border-color:#D9AE62;color:#4A130D}
+@media(min-width:1300px){#allrecords .dmt .w,#allrecords .dmt-h .w,#allrecords .dmt-f .w{width:1180px}#allrecords .dmc .w,#allrecords .dmv .w,#allrecords .dmo .w{max-width:1180px!important}}
+#allrecords .dmt-f .logo img,#allrecords .dmt-f .cols>div:first-child img{opacity:1;filter:brightness(0) invert(86%) sepia(32%) saturate(560%) hue-rotate(342deg) brightness(98%)}
+#allrecords .dz a.dz-b{background:none;border:1px solid #EBCB8E;color:#FBE7B8}#allrecords .dz a.dz-b:hover{background:#EBCB8E;color:#38150D}
+#allrecords .dz-c input{accent-color:#B8863B}
+#dmtBar{background:#3E0F0A!important;border-top-color:#EBCB8E!important}#dmtBar a.call{background:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C28C3B)!important;color:#38150D!important;font-weight:600}
+@media(min-width:960px){#allrecords section:has(.ct) .ct{grid-template-columns:minmax(0,min(560px,46vw));gap:26px}#allrecords section:has(.ct):before{width:54vw}}
+#allrecords a[data-dt="t"]:empty{display:inline-block;min-width:9.4em}
+</style>
+<script>
+(()=>{const C='https://static.tildacdn.com/tila',O={mortgage:'6565-6335-4237-a239-393761353434/coins',ipoteka:'6565-6335-4237-a239-393761353434/coins',semejnaya:'6565-6335-4237-a239-393761353434/coins',prodazha:'3565-6363-4037-b566-383233383833/house',pokupka:'3637-6666-4035-b434-396361613038/key',novostrojki:'3430-3864-4139-a666-636531653065/tower',poleznoe:'3330-6633-4562-b664-326438663730/book',strahovanie:'6435-6536-4833-a163-336165633663/lupa'},k=Object.keys(O).find(k=>location.pathname.slice(1).startsWith(k));document.documentElement.style.setProperty('--obj','url('+C+(k?O[k]:'3430-6362-4766-b561-343161313661/dark')+'.webp)')})();
+</script>
