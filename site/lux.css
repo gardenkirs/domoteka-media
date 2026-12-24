@@ -87,3 +87,8 @@ html{--gg:linear-gradient(103deg,#BF8838,#E8C171 26%,#FBE7B8 47%,#E3B963 66%,#C2
 #allrecords [data-record-type="702"] .t-submit{border:0!important}
 @media(max-width:959px){#allrecords section:has(.ct){background:linear-gradient(180deg,#3e0f0af2 0,#3e0f0ad9 62%,#3e0f0a4d),var(--obj,none) 60% 100%/auto 62% no-repeat #3E0F0A}#allrecords .dmt-hero .ph,#allrecords .pg .ph-img{margin:13px!important}}
 @media(prefers-reduced-motion:reduce){#allrecords .btn{transition:none}}
+#allrecords .ph-in.has img,#allrecords .lead-a img{border-radius:0!important;box-shadow:0 0 0 2px #D9AE62,0 0 0 8px #FAF3E7,0 0 0 9px #D9AE62,0 30px 50px -28px #3e0f0a99}
+#allrecords .ph-in.has{margin:9px}
+#allrecords .ar-cover{border-radius:0;box-shadow:0 0 0 2px #D9AE62,0 34px 60px -30px #1b0402}
+#allrecords .ar-top{padding-bottom:64px!important}#allrecords .ar-body h2{color:#4A130D!important}#allrecords .ar-q{border-color:#D9AE62;color:#4A130D}
+@media(min-width:1300px){#allrecords .dmt .w,#allrecords .dmt-h .w,#allrecords .dmt-f .w{width:1180px}#allrecords .dmc .w,#allrecords .dmv .w,#allrecords .dmo .w{max-width:1180px!important}}
